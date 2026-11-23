@@ -1,4 +1,7 @@
 # Journal Website
+> [!WARNING]
+> This repository is archived because development has been merged into [owen-59/journal](https://github.com/owen-59/journal).
+
 A journaling website like some certain more premium paid options, but without any AI features, or payment. It works on the web by storing your markdown files on your server, and storing them with front-matter (mostly) compatible with Obsidian and then hosting a website at which they are accessibly from. The website currently has no authentication, so do not expose it publicly. 
 
 ## Features
